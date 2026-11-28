@@ -1,0 +1,13 @@
+{
+  "id": "deshantourguide/ocl-p1-steve-train-1",
+  "title": "ocl-p1-steve-train-1",
+  "code_file": "run_steve.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": ["deshantourguide/ocl-p1-prep-movi-e"]
+}
