@@ -1,5 +1,8 @@
 # Object-centric learning with developmental constraints
 
+**Name:** Vibhusha K.K.L  
+**Index No:** 268290H
+
 ## Phase 1 results: STEVE at 64x64 on MOVi-E
 
 Training run in progress; FG-ARI will be added here when it finishes.
