@@ -5,7 +5,13 @@
 
 ## Phase 1 results: STEVE at 64x64 on MOVi-E
 
-Training run in progress; FG-ARI will be added here when it finishes.
+| Split (250 videos) | Video FG-ARI |
+| --- | --- |
+| `validation` | 44.87 |
+| `test` (first 250 videos) | 46.73 |
+
+One seed, 4,480 training steps (8 epochs), scored with the best-validation-loss checkpoint (epoch 8).
+FG-ARI ignores background pixels, and the predicted masks have not been inspected visually.
 
 ## Setup
 
@@ -26,7 +32,7 @@ This is a **resource-limited run**, so results are not comparable with the paper
 | Setting | This run | Paper / repository default |
 | --- | --- | --- |
 | Videos given to `train.py` (it trains on 70%) | 2,400 | all of the MOVi-E train split (9,749) |
-| Training time and steps | about 35 minutes; step count reported with the results | 200,000 steps |
+| Training time and steps | about 35 minutes, 4,480 steps | 200,000 steps |
 | LR warmup and temperature annealing | 1,000 steps | 30,000 steps |
 | Seeds | 1 | 3 in the authors' evaluation example |
 

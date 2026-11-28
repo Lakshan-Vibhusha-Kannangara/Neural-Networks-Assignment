@@ -1,0 +1,2 @@
+eval_data (epoch 8, 4480 steps): Done batches 41. Over 1 seeds, 	 FG-ARI MEAN = 44.867 	 STD = 0.000 .
+test_data (epoch 8, 4480 steps): Done batches 41. Over 1 seeds, 	 FG-ARI MEAN = 46.731 	 STD = 0.000 .
