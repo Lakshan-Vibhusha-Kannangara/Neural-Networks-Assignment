@@ -1,21 +1,38 @@
 # Object-centric learning with developmental constraints
 
-## Status
+## Phase 1 results: STEVE at 64x64 on MOVi-E
 
-Phase 1 (Task 1) is in progress. **No results yet**: the scripts below have been submitted to Kaggle but have not yet completed a run.
+Training run in progress; FG-ARI will be added here when it finishes.
 
-## Phase 1: STEVE at 64x64 on MOVi-E
+## Setup
 
 - Code: the authors' [STEVE repository](https://github.com/singhgautam/steve), cloned at run time and pinned
-  (`master` b8de3e6 for training, `evaluate` 0ed1254 for FG-ARI). Their scripts run unmodified.
-- Data: MOVi-E, resized from 128x128 to 64x64. Training uses the `train` split, evaluation the `validation` split.
-- Settings: the paper's 64x64 setting (4 decoder blocks, 32 CNN channels), batch size 24, episode length 3,
-  target 200,000 steps. All other values are the repository defaults.
+  (`master` b8de3e6 for training, `evaluate` 0ed1254 for FG-ARI). Their model, training and evaluation
+  scripts run unmodified.
+- Data: MOVi-E, resized from 128x128 to 64x64.
+- Evaluation: the authors' video-level FG-ARI (6-frame clips) on the `validation` split (250 videos) and the
+  first 250 videos of the `test` split. Their script drops the last incomplete batch.
+
+## Training configuration
+
+The paper's 64x64 model (4 decoder blocks, 32 CNN channels), batch size 24, episode length 3, 15 slots,
+seed 0. Learning rates and other values are the repository defaults.
+
+This is a **resource-limited run**, so results are not comparable with the paper's:
+
+| Setting | This run | Paper / repository default |
+| --- | --- | --- |
+| Videos given to `train.py` (it trains on 70%) | 2,400 | all of the MOVi-E train split (9,749) |
+| Training time and steps | about 35 minutes; step count reported with the results | 200,000 steps |
+| LR warmup and temperature annealing | 1,000 steps | 30,000 steps |
+| Seeds | 1 | 3 in the authors' evaluation example |
+
+## Files
 
 | File | Purpose |
 | --- | --- |
 | `phase1/prep/prepare_movi_e.py` | CPU job: download MOVi-E and store it as 64x64 arrays |
-| `phase1/train/run_steve.py` | GPU job: train, resume across sessions, compute FG-ARI |
+| `phase1/train/run_steve.py` | GPU job: train, then compute FG-ARI |
 
 ## How to run
 
@@ -24,8 +41,7 @@ Needs the Kaggle CLI with an API token. In each `kernel-metadata.json`, replace 
 ```sh
 kaggle kernels push -p phase1/prep
 # wait until the prep job has completed
-kaggle kernels push -p phase1/train --accelerator NvidiaTeslaT4
+kaggle kernels push -p phase1/train --accelerator NvidiaTeslaT4 -t 5400
 ```
 
-If 200,000 steps do not fit in one session, add the previous training job to `kernel_sources`
-under a new `id` and `title`, then push again to resume from its checkpoint.
+The scores are written to `results.txt` in the training job's output.
