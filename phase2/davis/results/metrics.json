@@ -1,0 +1,50 @@
+{
+ "training": {
+  "epoch": 38,
+  "steps": 21204,
+  "best_epoch": 10,
+  "best_steps": 5580,
+  "steps_per_epoch": 558
+ },
+ "test": {
+  "best_val_loss": {
+   "clip_fg_ari": 12.28071607855582,
+   "clip_mbo": 24.897645696432583,
+   "video_mean_fg_ari": 12.100463960771044,
+   "video_mean_mbo": 24.31793114188496,
+   "multi_object_fg_ari": 21.76056708656382,
+   "multi_object_mbo": 24.291557434374603,
+   "frame_fg_ari": 14.251081339271842,
+   "frame_mbo": 27.188344465974634,
+   "clips": 202,
+   "multi_object_clips": 114,
+   "frames": 1212
+  },
+  "final_epoch": {
+   "clip_fg_ari": 11.037264397717761,
+   "clip_mbo": 25.227234156754857,
+   "video_mean_fg_ari": 10.726831994963867,
+   "video_mean_mbo": 24.40730105090633,
+   "multi_object_fg_ari": 19.557257967885857,
+   "multi_object_mbo": 24.42842620816374,
+   "frame_fg_ari": 12.913341364318146,
+   "frame_mbo": 27.915715814765058,
+   "clips": 202,
+   "multi_object_clips": 114,
+   "frames": 1212
+  },
+  "grid_baseline": {
+   "clip_fg_ari": 11.134687627777112,
+   "clip_mbo": 24.542585735651723,
+   "video_mean_fg_ari": 11.159217566437984,
+   "video_mean_mbo": 24.341662419433717,
+   "multi_object_fg_ari": 19.72988509483313,
+   "multi_object_mbo": 20.788799619608724,
+   "frame_fg_ari": 11.410334616713243,
+   "frame_mbo": 25.12415746292428,
+   "clips": 202,
+   "multi_object_clips": 114,
+   "frames": 1212
+  }
+ }
+}
