@@ -1,0 +1,249 @@
+{
+ "dataset": "davis",
+ "training": {
+  "clean": {
+   "best_epoch": 10,
+   "last_epoch": 30
+  },
+  "blur": {
+   "best_epoch": 12,
+   "last_epoch": 30
+  },
+  "gray": {
+   "best_epoch": 11,
+   "last_epoch": 30
+  },
+  "ft_blur": {
+   "best_epoch": 37,
+   "last_epoch": 40
+  },
+  "ft_gray": {
+   "best_epoch": 38,
+   "last_epoch": 40
+  }
+ },
+ "failed_runs": [],
+ "settings": {
+  "epochs": 30,
+  "sigma": 1.1428571428571428,
+  "finetune": {
+   "ft_blur": [
+    "blur",
+    [
+     [
+      0.8571428571428571,
+      1.0,
+      2
+     ],
+     [
+      0.5714285714285714,
+      1.0,
+      2
+     ],
+     [
+      0.2857142857142857,
+      1.0,
+      2
+     ],
+     [
+      0.0,
+      1.0,
+      4
+     ]
+    ]
+   ],
+   "ft_gray": [
+    "gray",
+    [
+     [
+      0.8571428571428571,
+      0.25,
+      2
+     ],
+     [
+      0.5714285714285714,
+      0.5,
+      2
+     ],
+     [
+      0.2857142857142857,
+      0.75,
+      2
+     ],
+     [
+      0.0,
+      1.0,
+      4
+     ]
+    ]
+   ]
+  }
+ },
+ "test": {
+  "clean/best/matched": {
+   "fg_ari": 12.98437884705836,
+   "mbo": 25.559126487210555,
+   "ari": 3.018989229018492,
+   "multi_object_fg_ari": 23.007408132506917,
+   "multi_object_mbo": 24.376519486247123,
+   "frame_fg_ari": 15.291717441389578,
+   "frame_mbo": 27.874939824411005,
+   "clips": 202,
+   "multi_object_clips": 114
+  },
+  "clean/last/matched": {
+   "fg_ari": 11.447023034179658,
+   "mbo": 24.690941609039747,
+   "ari": 3.3050639842024303,
+   "multi_object_fg_ari": 20.283321516704305,
+   "multi_object_mbo": 24.153891898596626,
+   "frame_fg_ari": 13.880231966718531,
+   "frame_mbo": 27.42562113905757,
+   "clips": 202,
+   "multi_object_clips": 114
+  },
+  "blur/best/matched": {
+   "fg_ari": 10.568854905080595,
+   "mbo": 25.21437384392283,
+   "ari": 3.2951865478820017,
+   "multi_object_fg_ari": 18.727269217774385,
+   "multi_object_mbo": 24.596427748435993,
+   "frame_fg_ari": 12.691032327422363,
+   "frame_mbo": 27.855772184280003,
+   "clips": 202,
+   "multi_object_clips": 114
+  },
+  "blur/best/clean": {
+   "fg_ari": 10.311913292956726,
+   "mbo": 25.212154635102166,
+   "ari": 3.043570328753851,
+   "multi_object_fg_ari": 18.27198671208122,
+   "multi_object_mbo": 23.956526642794614,
+   "frame_fg_ari": 12.331609760915043,
+   "frame_mbo": 27.868937889099268,
+   "clips": 202,
+   "multi_object_clips": 114
+  },
+  "blur/last/matched": {
+   "fg_ari": 11.41288698631631,
+   "mbo": 25.90922171499598,
+   "ari": 3.3199800249296563,
+   "multi_object_fg_ari": 20.22283483540258,
+   "multi_object_mbo": 25.077142091684692,
+   "frame_fg_ari": 13.314676764879215,
+   "frame_mbo": 28.474897366391335,
+   "clips": 202,
+   "multi_object_clips": 114
+  },
+  "blur/last/clean": {
+   "fg_ari": 11.042118947035357,
+   "mbo": 26.36190346067379,
+   "ari": 2.9488194154617897,
+   "multi_object_fg_ari": 19.565859888606514,
+   "multi_object_mbo": 24.10730587951521,
+   "frame_fg_ari": 12.939972477297509,
+   "frame_mbo": 28.747993815653118,
+   "clips": 202,
+   "multi_object_clips": 114
+  },
+  "gray/best/matched": {
+   "fg_ari": 11.776239156859543,
+   "mbo": 25.597806436457383,
+   "ari": 2.9977305494138466,
+   "multi_object_fg_ari": 20.866669383207256,
+   "multi_object_mbo": 22.57361296624116,
+   "frame_fg_ari": 13.853573851457506,
+   "frame_mbo": 28.140525689817686,
+   "clips": 202,
+   "multi_object_clips": 114
+  },
+  "gray/best/clean": {
+   "fg_ari": 11.820070135355774,
+   "mbo": 23.656086525944627,
+   "ari": 2.5650066493110795,
+   "multi_object_fg_ari": 20.944334801244437,
+   "multi_object_mbo": 20.67448105620449,
+   "frame_fg_ari": 13.965270538839492,
+   "frame_mbo": 25.79740050783715,
+   "clips": 202,
+   "multi_object_clips": 114
+  },
+  "gray/last/matched": {
+   "fg_ari": 11.354482403718759,
+   "mbo": 24.916160394483096,
+   "ari": 3.0393604489591004,
+   "multi_object_fg_ari": 20.119346013606926,
+   "multi_object_mbo": 23.430211943172385,
+   "frame_fg_ari": 13.719002187523735,
+   "frame_mbo": 27.757523206959274,
+   "clips": 202,
+   "multi_object_clips": 114
+  },
+  "gray/last/clean": {
+   "fg_ari": 11.994994288510025,
+   "mbo": 23.239504109185685,
+   "ari": 2.6226504554816317,
+   "multi_object_fg_ari": 21.254288125254604,
+   "multi_object_mbo": 21.675621744110074,
+   "frame_fg_ari": 14.720570535089761,
+   "frame_mbo": 25.487149958887272,
+   "clips": 202,
+   "multi_object_clips": 114
+  },
+  "ft_blur/best/matched": {
+   "fg_ari": 10.650052690300324,
+   "mbo": 24.896947359758943,
+   "ari": 3.2743389071339752,
+   "multi_object_fg_ari": 18.87114599509356,
+   "multi_object_mbo": 24.07362069796588,
+   "frame_fg_ari": 12.678060787011802,
+   "frame_mbo": 27.832665026816947,
+   "clips": 202,
+   "multi_object_clips": 114
+  },
+  "ft_blur/last/matched": {
+   "fg_ari": 11.160731900945814,
+   "mbo": 24.690310219633123,
+   "ari": 3.4294157647381853,
+   "multi_object_fg_ari": 19.77603371921977,
+   "multi_object_mbo": 24.916459357467765,
+   "frame_fg_ari": 12.873915798459404,
+   "frame_mbo": 27.62800938383903,
+   "clips": 202,
+   "multi_object_clips": 114
+  },
+  "ft_gray/best/matched": {
+   "fg_ari": 12.940694010621463,
+   "mbo": 27.012708963540124,
+   "ari": 2.985385224341194,
+   "multi_object_fg_ari": 22.93000166794329,
+   "multi_object_mbo": 25.066546343156176,
+   "frame_fg_ari": 14.58182387089432,
+   "frame_mbo": 29.368141189147412,
+   "clips": 202,
+   "multi_object_clips": 114
+  },
+  "ft_gray/last/matched": {
+   "fg_ari": 12.844095659825726,
+   "mbo": 27.1427734796989,
+   "ari": 3.2591690346107995,
+   "multi_object_fg_ari": 22.758836169164884,
+   "multi_object_mbo": 24.860795411727945,
+   "frame_fg_ari": 14.430958775966682,
+   "frame_mbo": 29.471982587720355,
+   "clips": 202,
+   "multi_object_clips": 114
+  },
+  "grid_baseline": {
+   "fg_ari": 11.134687627777112,
+   "mbo": 24.542585735651723,
+   "ari": 2.0044353232350987,
+   "multi_object_fg_ari": 19.72988509483313,
+   "multi_object_mbo": 20.788799619608724,
+   "frame_fg_ari": 11.410334616713243,
+   "frame_mbo": 25.12415746292428,
+   "clips": 202,
+   "multi_object_clips": 114
+  }
+ }
+}
